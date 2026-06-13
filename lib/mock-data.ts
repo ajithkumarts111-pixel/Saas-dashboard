@@ -1,0 +1,266 @@
+// Mock data for FreelanceFlow dashboard
+
+export const metrics = {
+  totalEarned: 124500,
+  activeProjects: 6,
+  pendingInvoices: 3,
+  totalClients: 12,
+  earningsTrend: 12.5,
+  projectsTrend: 8.3,
+  invoicesTrend: -5.2,
+  clientsTrend: 15.0,
+}
+
+export const earningsData = [
+  { month: "Jan", earnings: 18500 },
+  { month: "Feb", earnings: 22000 },
+  { month: "Mar", earnings: 19800 },
+  { month: "Apr", earnings: 24500 },
+  { month: "May", earnings: 21200 },
+  { month: "Jun", earnings: 18500 },
+]
+
+export const recentActivity = [
+  {
+    id: "1",
+    clientName: "Priya Sharma",
+    project: "E-commerce Website",
+    status: "paid" as const,
+    amount: 45000,
+    date: "2024-01-15",
+  },
+  {
+    id: "2",
+    clientName: "Rahul Verma",
+    project: "Mobile App UI",
+    status: "pending" as const,
+    amount: 32000,
+    date: "2024-01-18",
+  },
+  {
+    id: "3",
+    clientName: "Anita Desai",
+    project: "Brand Identity",
+    status: "overdue" as const,
+    amount: 28000,
+    date: "2024-01-10",
+  },
+  {
+    id: "4",
+    clientName: "Vikram Singh",
+    project: "Web Application",
+    status: "paid" as const,
+    amount: 55000,
+    date: "2024-01-12",
+  },
+  {
+    id: "5",
+    clientName: "Neha Gupta",
+    project: "Dashboard Design",
+    status: "pending" as const,
+    amount: 18000,
+    date: "2024-01-20",
+  },
+]
+
+export const clients = [
+  {
+    id: "1",
+    name: "Priya Sharma",
+    company: "TechStart Solutions",
+    email: "priya@techstart.in",
+    phone: "+91 98765 43210",
+    totalProjects: 4,
+    totalPaid: 125000,
+    status: "active" as const,
+  },
+  {
+    id: "2",
+    name: "Rahul Verma",
+    company: "CloudNine Apps",
+    email: "rahul@cloudnine.co",
+    phone: "+91 87654 32109",
+    totalProjects: 2,
+    totalPaid: 64000,
+    status: "active" as const,
+  },
+  {
+    id: "3",
+    name: "Anita Desai",
+    company: "Designify Studio",
+    email: "anita@designify.in",
+    phone: "+91 76543 21098",
+    totalProjects: 3,
+    totalPaid: 84000,
+    status: "active" as const,
+  },
+  {
+    id: "4",
+    name: "Vikram Singh",
+    company: "DataFlow Analytics",
+    email: "vikram@dataflow.io",
+    phone: "+91 65432 10987",
+    totalProjects: 5,
+    totalPaid: 175000,
+    status: "active" as const,
+  },
+  {
+    id: "5",
+    name: "Neha Gupta",
+    company: "PixelPerfect Media",
+    email: "neha@pixelperfect.in",
+    phone: "+91 54321 09876",
+    totalProjects: 2,
+    totalPaid: 36000,
+    status: "active" as const,
+  },
+  {
+    id: "6",
+    name: "Amit Patel",
+    company: "GrowthHack Inc",
+    email: "amit@growthhack.co",
+    phone: "+91 43210 98765",
+    totalProjects: 1,
+    totalPaid: 28000,
+    status: "inactive" as const,
+  },
+  {
+    id: "7",
+    name: "Sunita Reddy",
+    company: "Innovate Labs",
+    email: "sunita@innovatelabs.in",
+    phone: "+91 32109 87654",
+    totalProjects: 3,
+    totalPaid: 92000,
+    status: "active" as const,
+  },
+  {
+    id: "8",
+    name: "Karan Malhotra",
+    company: "Digital Dreams",
+    email: "karan@digitaldreams.co",
+    phone: "+91 21098 76543",
+    totalProjects: 2,
+    totalPaid: 48000,
+    status: "inactive" as const,
+  },
+]
+
+export const invoices = [
+  {
+    id: "INV-001",
+    clientName: "Priya Sharma",
+    company: "TechStart Solutions",
+    amount: 45000,
+    dueDate: "2024-01-25",
+    status: "paid" as const,
+    issuedDate: "2024-01-10",
+  },
+  {
+    id: "INV-002",
+    clientName: "Rahul Verma",
+    company: "CloudNine Apps",
+    amount: 32000,
+    dueDate: "2024-01-30",
+    status: "pending" as const,
+    issuedDate: "2024-01-15",
+  },
+  {
+    id: "INV-003",
+    clientName: "Anita Desai",
+    company: "Designify Studio",
+    amount: 28000,
+    dueDate: "2024-01-05",
+    status: "overdue" as const,
+    issuedDate: "2023-12-20",
+  },
+  {
+    id: "INV-004",
+    clientName: "Vikram Singh",
+    company: "DataFlow Analytics",
+    amount: 55000,
+    dueDate: "2024-01-20",
+    status: "paid" as const,
+    issuedDate: "2024-01-05",
+  },
+  {
+    id: "INV-005",
+    clientName: "Neha Gupta",
+    company: "PixelPerfect Media",
+    amount: 18000,
+    dueDate: "2024-02-01",
+    status: "pending" as const,
+    issuedDate: "2024-01-18",
+  },
+  {
+    id: "INV-006",
+    clientName: "Sunita Reddy",
+    company: "Innovate Labs",
+    amount: 42000,
+    dueDate: "2024-01-08",
+    status: "overdue" as const,
+    issuedDate: "2023-12-25",
+  },
+]
+
+export const projects = {
+  inProgress: [
+    {
+      id: "p1",
+      name: "E-commerce Platform",
+      client: "Priya Sharma",
+      deadline: "2024-02-15",
+      progress: 65,
+      techStack: ["React", "Node.js", "MongoDB"],
+    },
+    {
+      id: "p2",
+      name: "Mobile Banking App",
+      client: "Vikram Singh",
+      deadline: "2024-02-28",
+      progress: 40,
+      techStack: ["React Native", "Firebase"],
+    },
+  ],
+  review: [
+    {
+      id: "p3",
+      name: "Admin Dashboard",
+      client: "Rahul Verma",
+      deadline: "2024-01-30",
+      progress: 90,
+      techStack: ["Next.js", "Tailwind", "PostgreSQL"],
+    },
+    {
+      id: "p4",
+      name: "Brand Guidelines",
+      client: "Anita Desai",
+      deadline: "2024-01-25",
+      progress: 95,
+      techStack: ["Figma", "Illustrator"],
+    },
+  ],
+  completed: [
+    {
+      id: "p5",
+      name: "Portfolio Website",
+      client: "Neha Gupta",
+      deadline: "2024-01-10",
+      progress: 100,
+      techStack: ["Next.js", "Framer Motion"],
+    },
+    {
+      id: "p6",
+      name: "API Integration",
+      client: "Sunita Reddy",
+      deadline: "2024-01-05",
+      progress: 100,
+      techStack: ["Node.js", "Express", "REST"],
+    },
+  ],
+}
+
+export type Client = (typeof clients)[number]
+export type Invoice = (typeof invoices)[number]
+export type Activity = (typeof recentActivity)[number]
+export type Project = (typeof projects.inProgress)[number]
